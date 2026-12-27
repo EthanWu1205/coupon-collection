@@ -15,6 +15,11 @@ Truly free stuff in one tab. Still-pay discounts in a separate, clearly flagged 
 
 </div>
 
+
+![Coupon app demo](samples/coupon-app-demo.webp)
+
+Demo screen made for this repo. Store names and the EXAMPLE20 code are placeholders.
+
 ---
 
 ## Rules that make it work
