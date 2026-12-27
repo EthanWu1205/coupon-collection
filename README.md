@@ -16,9 +16,6 @@ Truly free stuff in one tab. Still-pay discounts in a separate, clearly flagged 
 </div>
 
 
-![Coupon app demo](samples/coupon-app-demo.webp)
-
-Demo screen made for this repo. Store names and the EXAMPLE20 code are placeholders.
 
 ---
 
@@ -37,7 +34,7 @@ Run the app, seed examples, then add entries only after checking official terms.
 ## Status
 Built Dec 2026. License: see `LICENSE-NOTE.md`.
 ## Privacy
-No credentials, emails, personal photos, account data, or databases are included. Sample media is AI-generated or placeholder. Verify rights before using third-party characters, brands, music, or photos.
+No credentials, emails, personal photos, account data, or databases are included. Verify rights before using third-party characters, brands, music, or photos.
 
 ## Code
 Full app source included: `src/client/src/` (App.tsx, main.tsx, api.ts, plain.ts), `src/server/src/` (actions.ts, schema.ts, seed.ts), `client/index.html`, `package.json`, tsconfig.
